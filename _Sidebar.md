@@ -1,2 +1,2 @@
-[Home](Home)
-[Contacto](Contacto)
+* [Home](Home)
+** [Contacto](Contacto)
